@@ -3,8 +3,6 @@ set -uo pipefail
 
 mkdir -p /logs/verifier
 
-pip install --quiet --no-cache-dir pytest==8.4.1 pytest-json-ctrf==0.3.5
-
 pytest --ctrf /logs/verifier/ctrf.json /tests/test_outputs.py -rA
 status=$?
 
